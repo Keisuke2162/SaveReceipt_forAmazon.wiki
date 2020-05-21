@@ -1,6 +1,6 @@
 
 ## 要編集
 
-userID = "ユーザーID"
+userID = "ユーザーID"  
 userPass = "ユーザーパス"
 
